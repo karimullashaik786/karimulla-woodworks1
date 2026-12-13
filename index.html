@@ -1,0 +1,291 @@
+12.13 8:48 PM
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karimulla Shaik Custom Woodworks | 30+ Years Carpentry</title>
+  <style>
+    :root {
+      --bg: #FBF6EC;
+      --surface: #FFFDF8;
+      --ink: #241912;
+      --muted: #655246;
+      --accent: #6E3F23;
+      --border: #E5D7C3;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand { font-weight: 700; font-size: 1.05rem; }
+    .call-btn {
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 9px 15px;
+      border-radius: 8px;
+      font-weight: 600;
+    }
+    main { max-width: 1040px; margin: 0 auto; padding: 24px 16px 56px; }
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(1.6rem, 3.5vw, 2.3rem); }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-top: 10px; }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .tab {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    section { margin-bottom: 28px; }
+    section h2 { margin: 0 0 12px; font-size: 1.3rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      cursor: pointer;
+    }
+    .thumb {
+      height: 130px;
+      border-radius: 8px;
+      background: #EFE3CE;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 10px;
+      text-align: center;
+      padding: 8px;
+    }
+    .card h3 { margin: 0 0 4px; font-size: 1.02rem; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    dialog {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      color: var(--ink);
+      max-width: 460px;
+      width: calc(100% - 32px);
+      padding: 20px;
+    }
+    dialog::backdrop { background: rgba(0, 0, 0, 0.45); }
+    .close-btn {
+      margin-top: 14px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Karimulla Shaik Custom Woodworks</div>
+    <a class="call-btn" href="tel:+919347623798">Call +91 9347623798</a>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Handcrafted Carpentry Tailored to Your Wish</h1>
+      <p>
+        Led by <strong>Karimulla Shaik</strong> with <strong>30+ years of experience</strong>. Every bed,
+        cupboard, sofa, solid wood door, modular kitchen, and custom piece is crafted strictly according to
+        the customer's wish.
+      </p>
+      <div class="meta">
+        Service areas: <strong>All Andhra Pradesh, Hyderabad, Chennai, and Bangalore</strong> — Houses,
+        apartments, villas, and offices.
+      </div>
+    </section>
+    <div class="tabs" role="tablist" aria-label="Furniture categories">
+      <button class="tab active" data-filter="all">All</button>
+      <button class="tab" data-filter="beds">Beds</button>
+      <button class="tab" data-filter="cupboards">Cupboards</button>
+      <button class="tab" data-filter="sofas">Sofas</button>
+      <button class="tab" data-filter="doors">Solid Wood Doors</button>
+      <button class="tab" data-filter="kitchens">Modular Kitchens</button>
+    </div>
+    <section data-category="beds">
+      <h2>Custom Beds (3 Styles)</h2>
+      <div class="grid">
+        <article class="card" data-title="Storage Platform Bed" data-desc="Built-in drawers and clean headboard tailored to your room dimensions.">
+          <div class="thumb">Storage Platform Bed</div>
+          <h3>Storage Platform Bed</h3>
+          <p>Under-bed drawers and custom headboard.</p>
+        </article>
+        <article class="card" data-title="Classic Poster Bed" data-desc="Traditional wood joinery with proportions set to your wish.">
+          <div class="thumb">Classic Poster Bed</div>
+          <h3>Classic Poster Bed</h3>
+          <p>Timeless joinery and sturdy framing.</p>
+        </article>
+        <article class="card" data-title="Upholstered Headboard Bed" data-desc="Solid timber frame paired with your preferred fabric finish.">
+          <div class="thumb">Upholstered Headboard Bed</div>
+          <h3>Upholstered Headboard Bed</h3>
+          <p>Soft backrest with solid wood base.</p>
+        </article>
+      </div>
+    </section>
+    <section data-category="cupboards">
+      <h2>Cupboards (3 Styles)</h2>
+      <div class="grid">
+        <article class="card" data-title="Sliding Door Wardrobe" data-desc="Space-saving tracks and internal shelving arranged for your storage needs.">
+          <div class="thumb">Sliding Door Wardrobe</div>
+          <h3>Sliding Door Wardrobe</h3>
+          <p>Compact clearance with custom compartments.</p>
+        </article>
+        <article class="card" data-title="Floor-to-Ceiling Hinged Cupboard" data-desc="Full-height shutters and loft storage built wall-to-wall.">
+          <div class="thumb">Floor-to-Ceiling Cupboard</div>
+          <h3>Floor-to-Ceiling Hinged</h3>
+          <p>Full-height shutters and loft sections.</p>
+        </article>
+        <article class="card" data-title="Dressing & Loft Unit" data-desc="Integrated mirror, drawers, and overhead cabinets.">
+          <div class="thumb">Dressing &amp; Loft Unit</div>
+          <h3>Dressing &amp; Loft Unit</h3>
+          <p>Combined wardrobe, mirror, and drawers.</p>
+        </article>
+      </div>
+    </section>
+    <section data-category="sofas">
+      <h2>Sofas (3 Types)</h2>
+      <div class="grid">
+        <article class="card" data-title="L-Shaped Sectional Sofa" data-desc="Custom corner layout sized for living halls and apartments.">
+          <div class="thumb">L-Shaped Sectional</div>
+          <h3>L-Shaped Sectional</h3>
+          <p>Corner seating built to your hall size.</p>
+        </article>
+        <article class="card" data-title="3-Seater Timber Frame Sofa" data-desc="Exposed wood armrests with firm, lasting cushions.">
+          <div class="thumb">3-Seater Timber Sofa</div>
+          <h3>3-Seater Timber Frame</h3>
+          <p>Structured wood arms and balanced seating.</p>
+        </article>
+        <article class="card" data-title="Lounge & Settee Pair" data-desc="Compact seating for villas, foyers, and offices.">
+          <div class="thumb">Lounge &amp; Settee</div>
+          <h3>Lounge &amp; Settee Pair</h3>
+          <p>Flexible seating for homes and offices.</p>
+        </article>
+      </div>
+    </section>
+    <section data-category="doors">
+      <h2>Solid Wood Doors</h2>
+      <div class="grid">
+        <article class="card" data-title="Main Entrance Door" data-desc="Heavy solid wood entrance door crafted to your preferred carving and lock hardware.">
+          <div class="thumb">Main Door</div>
+          <h3>Main Door</h3>
+          <p>Statement entrance carpentry.</p>
+        </article>
+        <article class="card" data-title="Double Door" data-desc="Wide double-leaf solid wood doors for villas and large openings.">
+          <div class="thumb">Double Door</div>
+          <h3>Double Door</h3>
+          <p>Wide dual-panel entry doors.</p>
+        </article>
+        <article class="card" data-title="Bedroom & Mesh Doors" data-desc="Solid bedroom doors and protective mesh doors (no bathroom glass doors).">
+          <div class="thumb">Bedroom &amp; Mesh Doors</div>
+          <h3>Bedroom &amp; Mesh Doors</h3>
+          <p>Interior privacy and airflow screens.</p>
+        </article>
+      </div>
+    </section>
+    <section data-category="kitchens">
+      <h2>Modular Kitchens &amp; Custom Work</h2>
+      <div class="two-col">
+        <div class="panel">
+          <h3>What We Craft</h3>
+          <p>
+            Modular kitchens, pantry units, study desks, office workstations, and all carpentry styles shaped
+            strictly to the customer's wish.
+          </p>
+        </div>
+        <div class="panel">
+          <h3>Direct Phone Booking</h3>
+          <p>
+            No forms or middlemen—call <strong>Karimulla Shaik</strong> directly at
+            <a href="tel:+919347623798">+91 9347623798</a> for houses, apartments, villas, and offices.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog id="previewDialog">
+    <h3 id="dialogTitle"></h3>
+    <p id="dialogDesc"></p>
+    <button class="close-btn" id="closeDialog">Close</button>
+  </dialog>
+  <script>
+    const tabs = document.querySelectorAll('.tab');
+    const sections = document.querySelectorAll('main section[data-category]');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const filter = tab.dataset.filter;
+        tabs.forEach((t) => t.classList.toggle('active', t === tab));
+        sections.forEach((sec) => {
+          sec.style.display = filter === 'all' || sec.dataset.category === filter ? '' : 'none';
+        });
+      });
+    });
+    const dialog = document.getElementById('previewDialog');
+    const dialogTitle = document.getElementById('dialogTitle');
+    const dialogDesc = document.getElementById('dialogDesc');
+    document.querySelectorAll('.card').forEach((card) => {
+      card.addEventListener('click', () => {
+        dialogTitle.textContent = card.dataset.title;
+        dialogDesc.textContent = card.dataset.desc;
+        dialog.showModal();
+      });
+    });
+    document.getElementById('closeDialog').addEventListener('click', () => dialog.close());
+  </script>
+</body>
+</html>
+
